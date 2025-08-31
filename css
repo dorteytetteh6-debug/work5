@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <style>
+            body
+            {
+                background-color: skyblue;
+                background-image: url(work.jpg) ;
+                background-repeat: no-repeat;
+                background-position: top left;
+                background-attachment: fixed;
+            }
+        </style>
+    </head>
+    <body>
+
+    </body>
+</html>
